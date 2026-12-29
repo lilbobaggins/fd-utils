@@ -8591,6 +8591,9 @@ export const FLIGHTS: Record<string, Flight[]> = {
     { id:'tw-ack-hpn-170', airline:'Tradewind', dep:'01:20 PM', arr:'02:25 PM', dc:'ACK', ac:'HPN', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-27' },
     { id:'tw-ack-hpn-171', airline:'Tradewind', dep:'05:20 PM', arr:'06:25 PM', dc:'ACK', ac:'HPN', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-27' },
     { id:'tw-ack-hpn-172', airline:'Tradewind', dep:'10:00 AM', arr:'11:05 AM', dc:'ACK', ac:'HPN', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-27' },
+    { id:'tw-ack-hpn-173', airline:'Tradewind', dep:'01:20 PM', arr:'02:25 PM', dc:'ACK', ac:'HPN', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-28' },
+    { id:'tw-ack-hpn-174', airline:'Tradewind', dep:'05:20 PM', arr:'06:25 PM', dc:'ACK', ac:'HPN', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-28' },
+    { id:'tw-ack-hpn-175', airline:'Tradewind', dep:'08:30 PM', arr:'09:35 PM', dc:'ACK', ac:'HPN', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-28' },
   ],
   'APC-VNY': [
     { id:'aero-apc-vny-1', airline:'Aero', dep:'11:30 AM', arr:'12:45 PM', dc:'APC', ac:'VNY', dur:'1h 15m', price:1072, craft:'ERJ-135', seats:16, amen:['WiFi','Gourmet Catering','Champagne'], link:'aero.com', date:'2026-06-14' },
@@ -8892,6 +8895,9 @@ export const FLIGHTS: Record<string, Flight[]> = {
     { id:'tw-hpn-ack-168', airline:'Tradewind', dep:'03:50 PM', arr:'04:48 PM', dc:'HPN', ac:'ACK', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-27' },
     { id:'tw-hpn-ack-169', airline:'Tradewind', dep:'08:30 AM', arr:'09:28 AM', dc:'HPN', ac:'ACK', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-27' },
     { id:'tw-hpn-ack-170', airline:'Tradewind', dep:'11:50 AM', arr:'12:48 PM', dc:'HPN', ac:'ACK', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-27' },
+    { id:'tw-hpn-ack-171', airline:'Tradewind', dep:'03:40 PM', arr:'04:38 PM', dc:'HPN', ac:'ACK', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-28' },
+    { id:'tw-hpn-ack-172', airline:'Tradewind', dep:'07:00 PM', arr:'07:58 PM', dc:'HPN', ac:'ACK', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-28' },
+    { id:'tw-hpn-ack-173', airline:'Tradewind', dep:'11:50 AM', arr:'12:48 PM', dc:'HPN', ac:'ACK', dur:'0h 45m', price:1037, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2027-04-28' },
   ],
   'HPN-MVY': [
     { id:'tw-hpn-mvy-1', airline:'Tradewind', dep:'02:55 PM', arr:'03:48 PM', dc:'HPN', ac:'MVY', dur:'0h 40m', price:456, craft:'Pilatus PC-12', seats:6, amen:['WiFi','Snacks'], link:'flytradewind.com', date:'2026-11-29' },
